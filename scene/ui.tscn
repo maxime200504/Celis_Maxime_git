@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://bfeh53ilnsthv"]
+
+[ext_resource type="Script" uid="uid://v87njw6qb6fc" path="res://scene/ui.gd" id="1_kee8w"]
+[ext_resource type="Texture2D" uid="uid://cgqjfhqde4bgw" path="res://brackeys_platformer_assets (2)/sprites/coin.png" id="1_onfsl"]
+[ext_resource type="FontFile" uid="uid://cemetbma517xj" path="res://brackeys_platformer_assets (2)/fonts/PixelOperator8.ttf" id="3_xh8xk"]
+
+[node name="ui" type="CanvasLayer" unique_id=1245516293]
+script = ExtResource("1_kee8w")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=991720212]
+position = Vector2(18.75, 16)
+scale = Vector2(1.9117647, 1.75)
+texture = ExtResource("1_onfsl")
+hframes = 11
+
+[node name="number_coins" type="Label" parent="." unique_id=328125281]
+offset_left = 29.0
+offset_top = 9.0
+offset_right = 69.0
+offset_bottom = 25.0
+theme_override_colors/font_color = Color(0.029506557, 0.029506557, 0.029506557, 1)
+theme_override_colors/font_shadow_color = Color(0.91439086, 0, 0.22115564, 0)
+theme_override_fonts/font = ExtResource("3_xh8xk")
+text = "X0"

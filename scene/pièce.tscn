@@ -1,0 +1,61 @@
+[gd_scene format=3 uid="uid://cafie35s8tigk"]
+
+[ext_resource type="Script" uid="uid://dwxt2nar4csj1" path="res://scene/pièce.gd" id="1_cbdeu"]
+[ext_resource type="Texture2D" uid="uid://cgqjfhqde4bgw" path="res://brackeys_platformer_assets (2)/sprites/coin.png" id="1_wj6tb"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_w4qq1"]
+
+[sub_resource type="Animation" id="Animation_emkrx"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Coin:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+
+[sub_resource type="Animation" id="Animation_0tg4p"]
+resource_name = "coin"
+length = 1.2
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Coin:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0.033333335, 0.13333334, 0.23333333, 0.33333334, 0.43333334, 0.53333336, 0.6333333, 0.73333335, 0.8333333, 0.93333334, 1.0333333, 1.1333333),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_hcb8y"]
+_data = {
+&"RESET": SubResource("Animation_emkrx"),
+&"coin": SubResource("Animation_0tg4p")
+}
+
+[node name="pièce" type="Area2D" unique_id=22537422]
+script = ExtResource("1_cbdeu")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=363135147]
+position = Vector2(0, -1)
+shape = SubResource("CircleShape2D_w4qq1")
+
+[node name="Coin" type="Sprite2D" parent="." unique_id=1288441219]
+position = Vector2(0, -1)
+texture = ExtResource("1_wj6tb")
+hframes = 12
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=756781297]
+libraries/ = SubResource("AnimationLibrary_hcb8y")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
