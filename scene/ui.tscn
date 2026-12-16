@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bfeh53ilnsthv"]
 
-[ext_resource type="Script" uid="uid://v87njw6qb6fc" path="res://scene/ui.gd" id="1_kee8w"]
+[ext_resource type="Script" uid="uid://v87njw6qb6fc" path="res://script/ui.gd" id="1_kee8w"]
 [ext_resource type="Texture2D" uid="uid://cgqjfhqde4bgw" path="res://brackeys_platformer_assets (2)/sprites/coin.png" id="1_onfsl"]
 [ext_resource type="FontFile" uid="uid://cemetbma517xj" path="res://brackeys_platformer_assets (2)/fonts/PixelOperator8.ttf" id="3_xh8xk"]
 

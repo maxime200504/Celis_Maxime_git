@@ -38,7 +38,7 @@ func update_animation(dir):
 		knight.flip_h = false
 	pass
 	
-func _input(event):
+func _input(_event):
 	if Input.is_action_just_pressed("torche"):
 		point_light_2d.visible = !point_light_2d.visible
 		pass
