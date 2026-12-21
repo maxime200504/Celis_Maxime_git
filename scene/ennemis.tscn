@@ -1,96 +1,105 @@
 [gd_scene format=3 uid="uid://b703t7ruu33l7"]
 
 [ext_resource type="Texture2D" uid="uid://bbsf8au620a05" path="res://brackeys_platformer_assets (2)/sprites/slime_green.png" id="1_cp8tu"]
-[ext_resource type="Script" uid="uid://dlgyn2rsrjkbg" path="res://script/ennemis.gd" id="1_nepeg"]
+[ext_resource type="Script" uid="uid://dlgyn2rsrjkbg" path="res://scene/ennemis.gd" id="1_nepeg"]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_nepeg"]
-size = Vector2(14, 12)
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8opjc"]
+size = Vector2(14, 8)
 
 [sub_resource type="Animation" id="Animation_cp8tu"]
 length = 0.001
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("corp:frame")
+tracks/0/path = NodePath("Corp:frame")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 1,
-"values": [4]
+"values": [3]
 }
 
-[sub_resource type="Animation" id="Animation_y4mf0"]
+[sub_resource type="Animation" id="Animation_nepeg"]
 resource_name = "kill"
+length = 0.3
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("corp:frame")
+tracks/0/path = NodePath("Corp:frame")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
+"times": PackedFloat32Array(0, 0.09395241, 0.19964887),
+"transitions": PackedFloat32Array(1, 1, 1),
 "update": 1,
-"values": [10]
+"values": [9, 10, 0]
 }
 
 [sub_resource type="Animation" id="Animation_tdbbp"]
 resource_name = "walk"
-length = 0.4
+length = 0.2
 loop_mode = 1
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("corp:frame")
+tracks/0/path = NodePath("Corp:frame")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(0.033333335, 0.13333334, 0.23333333, 0.33371177),
-"transitions": PackedFloat32Array(1, 1, 1, 1),
+"times": PackedFloat32Array(0, 0.10066329),
+"transitions": PackedFloat32Array(1, 1),
 "update": 1,
-"values": [4, 5, 6, 7]
+"values": [5, 6]
 }
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_y4mf0"]
 _data = {
 &"RESET": SubResource("Animation_cp8tu"),
-&"kill": SubResource("Animation_y4mf0"),
+&"kill": SubResource("Animation_nepeg"),
 &"walk": SubResource("Animation_tdbbp")
 }
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_tdbbp"]
-size = Vector2(14, 6)
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_nepeg"]
+size = Vector2(16, 7)
 
-[node name="CharacterBody2D" type="CharacterBody2D" unique_id=1359609097]
-position = Vector2(80, 56)
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tdbbp"]
+size = Vector2(10, 4)
+
+[node name="ennemis" type="CharacterBody2D" unique_id=1666923073]
+position = Vector2(0, -5)
 script = ExtResource("1_nepeg")
 
-[node name="corp" type="Sprite2D" parent="." unique_id=266411246]
-position = Vector2(1, -3.5)
-scale = Vector2(1, 0.9583333)
+[node name="Corp" type="Sprite2D" parent="." unique_id=1202086217]
 texture = ExtResource("1_cp8tu")
 hframes = 4
 vframes = 3
-frame = 4
+frame = 3
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=441695050]
-position = Vector2(1, 2)
-shape = SubResource("RectangleShape2D_nepeg")
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=83968174]
+position = Vector2(0, 8)
+shape = SubResource("RectangleShape2D_8opjc")
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=265140840]
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=449565538]
 libraries/ = SubResource("AnimationLibrary_y4mf0")
 
-[node name="RayCast2D" type="RayCast2D" parent="." unique_id=1193906225]
-position = Vector2(2, 0)
-target_position = Vector2(25, 0)
+[node name="RayCast2D" type="RayCast2D" parent="." unique_id=635626731]
+position = Vector2(2, 3)
+target_position = Vector2(10, 0)
 
-[node name="Area2D" type="Area2D" parent="." unique_id=607065272]
-position = Vector2(-18, 0)
+[node name="Killzone" type="Area2D" parent="." unique_id=1580388092]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1915397027]
-position = Vector2(19, 5)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Killzone" unique_id=1434617923]
+position = Vector2(0, 8.5)
+shape = SubResource("RectangleShape2D_nepeg")
+
+[node name="Kill" type="Area2D" parent="." unique_id=87597844]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Kill" unique_id=2030551302]
+position = Vector2(0, 2)
 shape = SubResource("RectangleShape2D_tdbbp")
 
-[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
+[connection signal="animation_finished" from="AnimationPlayer" to="." method="_on_animation_player_animation_finished"]
+[connection signal="body_entered" from="Killzone" to="." method="_on_killzone_body_entered"]
+[connection signal="body_entered" from="Kill" to="." method="_on_kill_body_entered"]
