@@ -31,7 +31,6 @@ func set_direction():
 	if is_instance_valid(ray_cast_2d.get_collider()):
 		var collide = ray_cast_2d.get_collider()
 		if collide.is_in_group("tilemap"):
-			print(direction)
 			if direction == 1:
 				direction = -1
 				ray_cast_2d.target_position = Vector2(-10,0)
