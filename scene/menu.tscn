@@ -4,7 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://bsmiveyvtcirn" path="res://scene/world.tscn" id="2_bo06a"]
 [ext_resource type="Texture2D" uid="uid://lm3ye0udbvwi" path="res://brackeys_platformer_assets (2)/sprites/world_tileset.png" id="3_bo06a"]
 [ext_resource type="PackedScene" uid="uid://c80v0phvniexm" path="res://scene/joueur.tscn" id="4_15se8"]
-[ext_resource type="Script" uid="uid://drfajs0xq2bbl" path="res://scene/quit.gd" id="4_xs5te"]
+[ext_resource type="Script" uid="uid://drfajs0xq2bbl" path="res://script/quit.gd" id="4_xs5te"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_bo06a"]
 texture = ExtResource("3_bo06a")
@@ -245,11 +245,13 @@ position = Vector2(38, 272)
 
 [node name="Label2" type="Label" parent="." unique_id=517496003]
 layout_mode = 0
-offset_left = 192.0
-offset_top = 274.0
-offset_right = 305.0
-offset_bottom = 375.0
+offset_left = 109.0
+offset_top = 232.0
+offset_right = 417.0
+offset_bottom = 385.0
 text = "control:
 T:torche
 qd: movement
-space: jump"
+space: jump
+your mission: go find at least 20 gold piece
+but watch out there is  slime in the area"

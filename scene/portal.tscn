@@ -1,0 +1,262 @@
+[gd_scene format=3 uid="uid://cffw5e1pmpipx"]
+
+[ext_resource type="Script" uid="uid://c62uiyywp6u8a" path="res://script/portal.gd" id="1_0ahy5"]
+[ext_resource type="Texture2D" uid="uid://detcekobmvfpu" path="res://brackeys_platformer_assets (2)/Portal/Portal/Portal_100x100px1.png" id="2_w3mx4"]
+[ext_resource type="Texture2D" uid="uid://nu4n1v0enobs" path="res://brackeys_platformer_assets (2)/Portal/Portal/Portal_100x100px2.png" id="3_mq5st"]
+[ext_resource type="Texture2D" uid="uid://cx53th3vjdwdi" path="res://brackeys_platformer_assets (2)/Portal/Portal/Portal_100x100px3.png" id="4_1ibx6"]
+[ext_resource type="Texture2D" uid="uid://cl6muaodoppx7" path="res://brackeys_platformer_assets (2)/Portal/Portal/Portal_100x100px4.png" id="5_ecsbm"]
+[ext_resource type="Texture2D" uid="uid://bplwne2whhw1t" path="res://brackeys_platformer_assets (2)/Portal/Portal/Portal_100x100px5.png" id="6_xwgcd"]
+[ext_resource type="Texture2D" uid="uid://d31qlkc5ttvun" path="res://brackeys_platformer_assets (2)/Portal/Portal/Portal_100x100px6.png" id="7_ikr5v"]
+[ext_resource type="Texture2D" uid="uid://b4prui4lf86i5" path="res://brackeys_platformer_assets (2)/Portal/Portal/Portal_100x100px7.png" id="8_v1dkr"]
+[ext_resource type="Texture2D" uid="uid://d0r7ya4c2qdf3" path="res://brackeys_platformer_assets (2)/Portal/Portal/Portal_100x100px8.png" id="9_o5kcc"]
+[ext_resource type="Texture2D" uid="uid://dn6uce5dwnktu" path="res://brackeys_platformer_assets (2)/Portal/Portal/Portal_100x100px9.png" id="10_u4v7q"]
+[ext_resource type="Texture2D" uid="uid://dowmy14u3ouv1" path="res://brackeys_platformer_assets (2)/Portal/Portal/Portal_100x100px10.png" id="11_boxov"]
+[ext_resource type="Texture2D" uid="uid://cdrn8yrg6tfnu" path="res://brackeys_platformer_assets (2)/Portal/Portal/Portal_100x100px11.png" id="12_8vriq"]
+[ext_resource type="Texture2D" uid="uid://sn6v80hevrng" path="res://brackeys_platformer_assets (2)/Portal/Portal/Portal_100x100px12.png" id="13_lmjs5"]
+[ext_resource type="Texture2D" uid="uid://cnmcnc44fihb3" path="res://brackeys_platformer_assets (2)/Portal/Portal/Portal_100x100px13.png" id="14_e7sdy"]
+[ext_resource type="Texture2D" uid="uid://c86u5mbclbch4" path="res://brackeys_platformer_assets (2)/Portal/Portal/Portal_100x100px14.png" id="15_0xlh6"]
+[ext_resource type="Texture2D" uid="uid://12vb2o5sa0mc" path="res://brackeys_platformer_assets (2)/Portal/Portal/Portal_100x100px15.png" id="16_ja1p7"]
+[ext_resource type="Texture2D" uid="uid://bq4v1rbhg203v" path="res://brackeys_platformer_assets (2)/Portal/Portal/Portal_100x100px16.png" id="17_wiwor"]
+[ext_resource type="Texture2D" uid="uid://dsg1dtl8ifhok" path="res://brackeys_platformer_assets (2)/Portal/Portal/Portal_100x100px17.png" id="18_nq2d2"]
+[ext_resource type="Texture2D" uid="uid://drtxg0tjsw8vx" path="res://brackeys_platformer_assets (2)/Portal/Portal/Portal_100x100px18.png" id="19_c61lm"]
+[ext_resource type="Texture2D" uid="uid://cmj4guxhcslmm" path="res://brackeys_platformer_assets (2)/Portal/Portal/Portal_100x100px19.png" id="20_ni8uv"]
+[ext_resource type="Texture2D" uid="uid://htt0aj1dmnc2" path="res://brackeys_platformer_assets (2)/Portal/Portal/Portal_100x100px20.png" id="21_nmyae"]
+[ext_resource type="Texture2D" uid="uid://bc2n8yyodsot5" path="res://brackeys_platformer_assets (2)/Portal/Portal/Portal_100x100px21.png" id="22_cqd6d"]
+[ext_resource type="Texture2D" uid="uid://76kfo5j3dg0f" path="res://brackeys_platformer_assets (2)/Portal/Portal/Portal_100x100px22.png" id="23_2a1ih"]
+[ext_resource type="Texture2D" uid="uid://bc8vg06832uq1" path="res://brackeys_platformer_assets (2)/Portal/Portal/Portal_100x100px23.png" id="24_ryyvc"]
+[ext_resource type="Texture2D" uid="uid://uxapp2qmbnew" path="res://brackeys_platformer_assets (2)/Portal/Portal/Portal_100x100px24.png" id="25_7dqse"]
+[ext_resource type="Texture2D" uid="uid://b8tv8m58owlq0" path="res://brackeys_platformer_assets (2)/Portal/Portal/Portal_100x100px25.png" id="26_xsab2"]
+[ext_resource type="Texture2D" uid="uid://dnln1l6x2sm80" path="res://brackeys_platformer_assets (2)/Portal/Portal/Portal_100x100px26.png" id="27_jrgjl"]
+[ext_resource type="Texture2D" uid="uid://cytoiag5ah30p" path="res://brackeys_platformer_assets (2)/Portal/Portal/Portal_100x100px27.png" id="28_2rydc"]
+[ext_resource type="Texture2D" uid="uid://b7ltrwemp73th" path="res://brackeys_platformer_assets (2)/Portal/Portal/Portal_100x100px28.png" id="29_4tmtp"]
+[ext_resource type="Texture2D" uid="uid://diel5wm5banxe" path="res://brackeys_platformer_assets (2)/Portal/Portal/Portal_100x100px29.png" id="30_gchco"]
+[ext_resource type="Texture2D" uid="uid://cc0v47hr2olko" path="res://brackeys_platformer_assets (2)/Portal/Portal/Portal_100x100px30.png" id="31_bkq6w"]
+[ext_resource type="Texture2D" uid="uid://clkukefytqh1l" path="res://brackeys_platformer_assets (2)/Portal/Portal/Portal_100x100px31.png" id="32_652mu"]
+[ext_resource type="Texture2D" uid="uid://bj210hwjda7sf" path="res://brackeys_platformer_assets (2)/Portal/Portal/Portal_100x100px32.png" id="33_muu3s"]
+[ext_resource type="Texture2D" uid="uid://b7v8s8py7tcm4" path="res://brackeys_platformer_assets (2)/Portal/Portal/Portal_100x100px33.png" id="34_hrjut"]
+[ext_resource type="Texture2D" uid="uid://bw8y4yq568r3" path="res://brackeys_platformer_assets (2)/Portal/Portal/Portal_100x100px34.png" id="35_8a477"]
+[ext_resource type="Texture2D" uid="uid://btgivg1i7e8ns" path="res://brackeys_platformer_assets (2)/Portal/Portal/Portal_100x100px35.png" id="36_qyvo6"]
+[ext_resource type="Texture2D" uid="uid://dvgfuj65dl6il" path="res://brackeys_platformer_assets (2)/Portal/Portal/Portal_100x100px36.png" id="37_33sjg"]
+[ext_resource type="Texture2D" uid="uid://by7x273plvjtw" path="res://brackeys_platformer_assets (2)/Portal/Portal/Portal_100x100px37.png" id="38_dd5yx"]
+[ext_resource type="Texture2D" uid="uid://bfycxvrr60caw" path="res://brackeys_platformer_assets (2)/Portal/Portal/Portal_100x100px38.png" id="39_7x1u1"]
+[ext_resource type="Texture2D" uid="uid://ckqsli5a5r6h0" path="res://brackeys_platformer_assets (2)/Portal/Portal/Portal_100x100px39.png" id="40_30vw1"]
+[ext_resource type="Texture2D" uid="uid://blcqcpkak4f38" path="res://brackeys_platformer_assets (2)/Portal/Portal/Portal_100x100px40.png" id="41_itmgc"]
+[ext_resource type="Texture2D" uid="uid://bobh18s0xjj1u" path="res://brackeys_platformer_assets (2)/Portal/Portal/Portal_100x100px41.png" id="42_w5v2l"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_y3jn2"]
+size = Vector2(69, 112)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_qosbv"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_w3mx4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_mq5st")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_1ibx6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_ecsbm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_xwgcd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_ikr5v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_v1dkr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_o5kcc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_u4v7q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_boxov")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_8vriq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_lmjs5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_e7sdy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_0xlh6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_ja1p7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_wiwor")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_nq2d2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_c61lm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_ni8uv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_nmyae")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_cqd6d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_2a1ih")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_ryyvc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_7dqse")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_xsab2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_jrgjl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_2rydc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_4tmtp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_gchco")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_bkq6w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_652mu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_muu3s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_hrjut")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_8a477")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_qyvo6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_33sjg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_dd5yx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_7x1u1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_30vw1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_itmgc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_w5v2l")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 24.0
+}]
+
+[sub_resource type="Animation" id="Animation_w3mx4"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("AnimatedSprite2D:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1.3, 1.3)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("AnimatedSprite2D:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+
+[sub_resource type="Animation" id="Animation_1ibx6"]
+resource_name = "idle"
+length = 0.39999999999999997
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("AnimatedSprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.100743175, 0.20148635, 0.30222952),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [0, 1, 2, 3]
+}
+
+[sub_resource type="Animation" id="Animation_mq5st"]
+resource_name = "spawn"
+length = 0.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("AnimatedSprite2D:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0.0073069036, 0.26666668, 0.46666667),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(1e-05, 1e-05), Vector2(1.3, 1.3), Vector2(1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_1ibx6"]
+_data = {
+&"RESET": SubResource("Animation_w3mx4"),
+&"idle": SubResource("Animation_1ibx6"),
+&"spawn": SubResource("Animation_mq5st")
+}
+
+[node name="Portal" type="Area2D" unique_id=1556373370]
+script = ExtResource("1_0ahy5")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=22294741]
+position = Vector2(-6, -16)
+shape = SubResource("RectangleShape2D_y3jn2")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=101296338]
+scale = Vector2(1.3, 1.3)
+sprite_frames = SubResource("SpriteFrames_qosbv")
+animation = &"idle"
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=494636686]
+libraries/ = SubResource("AnimationLibrary_1ibx6")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

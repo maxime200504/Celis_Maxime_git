@@ -6,6 +6,8 @@
 [ext_resource type="PackedScene" uid="uid://cafie35s8tigk" path="res://scene/pièce.tscn" id="4_m5mgf"]
 [ext_resource type="PackedScene" uid="uid://440cfgy8ivnr" path="res://scene/drowning.tscn" id="5_emkrx"]
 [ext_resource type="PackedScene" uid="uid://b703t7ruu33l7" path="res://scene/ennemis.tscn" id="6_0tg4p"]
+[ext_resource type="PackedScene" uid="uid://cffw5e1pmpipx" path="res://scene/portal.tscn" id="7_hcb8y"]
+[ext_resource type="PackedScene" uid="uid://c1uhmes2jwprt" path="res://scene/Win.tscn" id="8_y3jn2"]
 
 [sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_m5mgf"]
 polygon = PackedVector2Array(-8, 0.17410469, -5.91951, 0.52231026, 8, 0, 8, 8, -8, 8)
@@ -321,7 +323,7 @@ position = Vector2(879, 457)
 position = Vector2(1024, 448)
 
 [node name="pièce5" parent="." unique_id=405004181 instance=ExtResource("4_m5mgf")]
-position = Vector2(1024, 448)
+position = Vector2(1063, 448)
 
 [node name="pièce6" parent="." unique_id=1148708469 instance=ExtResource("4_m5mgf")]
 position = Vector2(1502, 456)
@@ -366,7 +368,7 @@ position = Vector2(1274, 443)
 position = Vector2(1223, 595)
 
 [node name="pièce20" parent="." unique_id=893570269 instance=ExtResource("4_m5mgf")]
-position = Vector2(1223, 595)
+position = Vector2(1260, 632)
 
 [node name="pièce21" parent="." unique_id=1141524056 instance=ExtResource("4_m5mgf")]
 position = Vector2(1243, 788)
@@ -438,9 +440,9 @@ shadow_filter_smooth = 2.0
 [node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=1454151332]
 color = Color(0.5609549, 0.5609549, 0.5609549, 1)
 
-[node name="Area2D" parent="." unique_id=776924606 instance=ExtResource("5_emkrx")]
+[node name="water2" parent="." unique_id=776924606 instance=ExtResource("5_emkrx")]
 
-[node name="Area2D2" parent="." unique_id=181914967 instance=ExtResource("5_emkrx")]
+[node name="water" parent="." unique_id=181914967 instance=ExtResource("5_emkrx")]
 position = Vector2(-650, 287)
 
 [node name="ennemis" parent="." unique_id=1666923073 instance=ExtResource("6_0tg4p")]
@@ -455,5 +457,10 @@ rotation = -0.016017552
 special = true
 special_color = Color(1, 0, 0.21568628, 1)
 
-[connection signal="body_entered" from="Area2D" to="joueur" method="_on_area_2d_body_entered"]
-[connection signal="body_entered" from="Area2D2" to="joueur" method="_on_area_2d_body_entered"]
+[node name="Portal" parent="." unique_id=1556373370 instance=ExtResource("7_hcb8y")]
+position = Vector2(3477, 1337)
+target_scene = ExtResource("8_y3jn2")
+hide_sprite = true
+
+[connection signal="body_entered" from="water2" to="joueur" method="_on_area_2d_body_entered"]
+[connection signal="body_entered" from="water" to="joueur" method="_on_area_2d_body_entered"]
