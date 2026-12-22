@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://b703t7ruu33l7"]
 
 [ext_resource type="Texture2D" uid="uid://bbsf8au620a05" path="res://brackeys_platformer_assets (2)/sprites/slime_green.png" id="1_cp8tu"]
-[ext_resource type="Script" uid="uid://dlgyn2rsrjkbg" path="res://scene/ennemis.gd" id="1_nepeg"]
+[ext_resource type="Script" uid="uid://dlgyn2rsrjkbg" path="res://script/ennemis.gd" id="1_nepeg"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_8opjc"]
 size = Vector2(14, 8)
